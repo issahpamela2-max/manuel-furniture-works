@@ -1,0 +1,10 @@
+db_cred.php
+paystack_config.php
+momo_config.php
+mail_config.php
+core/google_config.php
+core/app_secret.php
+error/*.log
+uploads/custom/*
+!uploads/custom/index.php
+.DS_Store
